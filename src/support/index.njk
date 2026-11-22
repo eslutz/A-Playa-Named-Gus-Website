@@ -12,9 +12,7 @@ navCurrent: "support"
       <h1>Support</h1>
       <p class="page-intro">Get help connecting to a Jellyfin server, playing media, using downloads, and reporting reproducible issues.</p>
     </div>
-    <h3>iPhone and iPad themes</h3>
-  <p>In Settings → Appearance, choose Gus Default, Apple Default, or a custom accent with the system color picker. Theme is saved on this device and is separate from light or dark appearance. Closing Now Playing keeps prepared audio available in the mini-player.</p>
-</section>
+  </section>
 
   <section class="page">
     <div class="content-grid">
@@ -39,6 +37,15 @@ navCurrent: "support"
         <article class="content-block">
           <h2>FAQ</h2>
           <div class="faq">
+            <h3>How do I manage recent searches?</h3>
+            <p>In Search, Clear Results returns to Recent Searches. Select a recent search to run it again, use Remove from History on an entry, or use Clear Search History to remove all entries.</p>
+          </div>
+          <div class="faq">
+            <h3>How do I change colors or show series progress?</h3>
+            <p>In Settings → Appearance on iPhone or iPad, choose Gus Default, Apple Default or a custom accent. Gus saves your color on this device and adjusts control colors for the background and contrast setting. Light and dark appearance can follow the system.</p>
+            <p>Enable <strong>Show Series Progress</strong> to show progress supplied by Jellyfin on series cards. This setting starts off. Episodes still show their own progress.</p>
+          </div>
+          <div class="faq">
             <h3>Why does a saved item have missing artwork or appear unavailable?</h3>
             <p>Moving or rebuilding a Jellyfin library can change an item's ID. Confirm that the item still appears in Jellyfin, then refresh Home in Gus. When your build offers Choose Replacement, select the correct library item and edition. Downloaded files stay on the device; transferring saved progress to a replacement requires a separate confirmation. Older builds may require removing the saved queue entry and adding the current library item again.</p>
           </div>
@@ -62,8 +69,8 @@ navCurrent: "support"
           </div>
           <div class="faq">
             <h3>How do I change my Jellyfin profile?</h3>
-            <p>In builds with the updated profile editor, open Settings → Account → View and Edit Profile. On tvOS 27, use the account menu in the sidebar. You can change your username, playback languages, profile picture or password. Change Profile Picture opens Photos on iPhone, iPad, Mac and Vision Pro. On Apple TV, choose a photo from your Jellyfin library.</p>
-            <p>Enter your current Jellyfin password to save changes. In builds that support passwordless profile editing, leave Current Password blank if your account has no password. To set or change a password, enter and confirm the new one. The changes apply to the signed-in Jellyfin account. A new username becomes your sign-in name, and a password change signs your other Jellyfin devices out.</p>
+            <p>In builds with the updated profile editor, open Settings → Account and select your username. On tvOS 27, use the account menu in the sidebar. You can change your username, playback languages, profile picture or password. Select your picture or its edit badge and choose Choose Photo or Remove Photo. Choose Photo opens Photos on iPhone, iPad, Mac and Vision Pro. On Apple TV, choose a photo from your Jellyfin library.</p>
+            <p>Enter your current Jellyfin password to save changes. In builds that support passwordless profile editing, leave Current Password blank if your account has no password. To set or change a password, enter it twice. Each new-password field has an eye control for checking what you typed. The changes apply to the signed-in Jellyfin account. A new username becomes your sign-in name, and a password change signs your other Jellyfin devices out.</p>
           </div>
           <div class="faq">
             <h3>How do I connect or hide Discover?</h3>
@@ -83,7 +90,7 @@ navCurrent: "support"
           </div>
           <div class="faq">
             <h3>Does Gus support Quick Connect?</h3>
-            <p>Quick Connect support is part of the sign-in flow when the connected Jellyfin server supports it.</p>
+            <p>If the Jellyfin server enables Quick Connect, choose it on the device you want to sign in and read the six-digit code. On a Gus device already signed in to that server, open your profile in Settings → Account, choose Authorize Another Device, enter the code and select Authorize Device.</p>
           </div>
           <div class="faq">
             <h3>Why can local server discovery ask for network permission?</h3>
@@ -128,10 +135,10 @@ navCurrent: "support"
           </div>
           <div class="faq">
             <h3>How do I find media saved on my device?</h3>
-            <p>The Downloaded section provides local search and show/season browsing, with a link to Manage Downloads. Completed files and saved thumbnails are available on your device. Missing artwork is retried while online; unavailable server images use a placeholder.</p>
+            <p>Open Downloads to search your saved media, change the media filter or browse shows by season. Open the ellipsis menu and choose Manage Downloads to see transfers and storage. Completed files and saved thumbnails are available on your device. Missing artwork is retried while online; unavailable server images use a placeholder.</p>
             <p>The updated transfer screen shows bytes received even when the server does not provide a total size. Percentage and approximate remaining time require a reliable size and measured speed. Processing estimates may be unavailable.</p>
             <p>Gus checks available device space before starting or resuming a transfer and accounts for known sizes and active downloads. If a download runs out of room, free space and choose Try Again in Settings → Downloads.</p>
-            <p>In the current candidate, swipe Delete removes an item immediately from Downloaded. In Settings → Downloads, choose Select, then select individual rows or Select All. The trash action appears once you select a download and asks for confirmation. Removing downloads frees space on this device. Delete After Finishing is off by default. When enabled, Gus removes completed video and audio automatically and removes books when you close its reader at the end. External readers cannot report completion to Gus.</p>
+            <p>In the current candidate, swipe Delete removes an item immediately from Downloads. In Settings → Downloads, choose Select, then select individual rows or Select All. The trash action appears once you select a download and asks for confirmation. Removing downloads frees space on this device. Delete After Finishing is off by default. When enabled, Gus removes completed video and audio automatically and removes books when you close its reader at the end. External readers cannot report completion to Gus.</p>
             <p>On iPhone and iPad, the updated background lifecycle saves completed transfers while Gus is backgrounded. Do not force-quit Gus while downloading. This update is undergoing physical-device acceptance; availability depends on the installed release.</p>
           </div>
           <div class="faq">
@@ -143,7 +150,7 @@ navCurrent: "support"
 
       <section aria-labelledby="client-diagnostics">
         <h2 id="client-diagnostics">Client diagnostics (in development)</h2>
-        <p>Settings → Developer → Client Logs prepares a local JSON support export with the latest 200 app events and available performance summaries. Names, media titles, server addresses and sign-in details are excluded. Nothing is uploaded automatically. Supported platforms offer native sharing; Apple TV requires a paired Mac and a development-installed app for Xcode container extraction. TestFlight extraction and physical-device acceptance are not confirmed. See the <a href="https://github.com/eslutz/A-Playa-Named-Gus/wiki/Apple-TV">Apple TV guide</a>.</p>
+        <p>In Settings → Developer → Client Logs, open an event or choose View All Events for the full list. Under Device Performance, select the retained reports count to inspect available summaries. Client Logs prepares a local JSON support export with the latest 200 app events and available performance summaries. Names, media titles, server addresses and sign-in details are excluded. Nothing is uploaded automatically. Supported platforms offer native sharing; Apple TV requires a paired Mac and a development-installed app for Xcode container extraction. TestFlight extraction and physical-device acceptance are not confirmed. See the <a href="https://github.com/eslutz/A-Playa-Named-Gus/wiki/Apple-TV">Apple TV guide</a>.</p>
       </section>
 
       <aside class="side-panel" aria-labelledby="support-links">
