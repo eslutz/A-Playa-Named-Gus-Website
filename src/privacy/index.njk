@@ -19,7 +19,7 @@ navCurrent: "privacy"
       <div>
         <article class="content-block">
           <h2>Last updated</h2>
-          <p>November 17, 2026</p>
+          <p>November 22, 2026</p>
         </article>
 
         <article class="content-block">
@@ -35,6 +35,12 @@ navCurrent: "privacy"
             <li>Optional downloaded media files and metadata for the active Jellyfin server and user on iPhone, iPad, Mac, and Apple Vision Pro.</li>
           </ul>
           <p>Downloaded media is stored in the app container, scoped by server and user, and excluded from device backup. Apple TV does not support persistent local downloads in Gus.</p>
+        </article>
+
+        <article class="content-block">
+          <h2>Siri, Shortcuts, and widgets</h2>
+          <p>In builds with expanded Shortcuts support, a shortcut can look up library items and perform actions as the signed-in Jellyfin profile. Shortcuts you create can pass selected information to their other actions. Gus shares a library link using its public link domain, the server identifier and the item identifier. Authentication stays in Keychain.</p>
+          <p>Personal suggestions and widget history are off by default for each profile. Under Settings → Siri and Shortcuts you can enable them and choose whether titles may appear on the Lock Screen. Gus provides its widgets with a short-lived local snapshot. Device and system privacy settings can further limit what appears.</p>
         </article>
 
         <article class="content-block">
