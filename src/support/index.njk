@@ -115,6 +115,10 @@ navCurrent: "support"
             <p>Retired local-playlist imports and old queue formats are removed without importing them; current server-backed lists, offline drafts and current saved state remain supported. See the <a href="https://github.com/eslutz/A-Playa-Named-Gus/wiki/App-Wide-Refinement">refinement guide</a>. Availability depends on the installed build. Implementation and local checks do not establish physical-device, iCloud, hosted CI or release acceptance.</p>
           </div>
           <div class="faq">
+            <h3>How do I use the Live TV Guide?</h3>
+            <p>In builds with Guide, open Live TV and choose Guide to browse current and upcoming airings from your Jellyfin server. A current airing offers Watch Live. Accounts with DVR management permission can request a recording. Gus marks it Scheduled after finding the matching timer on your server.</p>
+          </div>
+          <div class="faq">
             <h3>Why does playback fail for some files?</h3>
             <p>Playback depends on the media, Jellyfin server capabilities, network conditions, and AVKit support on the current Apple platform. Compatible originals play directly at original quality. When only the container packaging is incompatible, Gus asks Jellyfin to remux compatible video and audio without re-encoding; unsupported streams require transcoding. Live TV uses the same native player; Gus asks Jellyfin for compatible segmented HLS when a transport-stream source needs repackaging. Compatible MP4 files remain eligible for direct playback. If a file fails, include format details and whether it direct-plays or transcodes on the server.</p>
           </div>
